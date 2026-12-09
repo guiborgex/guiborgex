@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Guilherme Gouveia — Identity &amp; Access Management · Security">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1b2430" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b0f14" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#0b0f14" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#0b0f14" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3ddc97" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#3ddc97" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#3ddc97" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- base -->
+  <rect width="1200" height="300" rx="12" fill="#0b0f14"/>
+  <rect width="1200" height="300" rx="12" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="12" fill="url(#fade)"/>
+
+  <!-- slow scan line -->
+  <rect x="0" y="-60" width="1200" height="60" fill="url(#scan)">
+    <animate attributeName="y" from="-60" to="300" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- left accent bar -->
+  <rect x="64" y="70" width="3" height="160" fill="#3ddc97"/>
+
+  <!-- terminal prompt -->
+  <text x="88" y="92" class="mono" font-size="16" fill="#5c6b7a">
+    <tspan fill="#3ddc97">guiborgex@sec</tspan><tspan fill="#5c6b7a">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#5c6b7a">$ whoami</tspan>
+  </text>
+
+  <!-- name -->
+  <text x="86" y="150" class="sans" font-size="48" font-weight="600" fill="#e6edf3" letter-spacing="-0.5">Guilherme Gouveia</text>
+
+  <!-- role -->
+  <text x="88" y="190" class="mono" font-size="18" fill="#9aa7b4">Identity &amp; Access Management<tspan fill="#3ddc97"> · </tspan>Cybersecurity</text>
+
+  <!-- tagline + cursor -->
+  <text x="88" y="226" class="mono" font-size="15" fill="#5c6b7a">&gt; least privilege, by default <tspan fill="#3ddc97" font-weight="700">_<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
+
+  <!-- lock / key glyph (right) -->
+  <g transform="translate(930 70)" fill="none" stroke="#3ddc97" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 70V46a32 32 0 0 1 64 0v24" stroke-opacity="0.9"/>
+    <rect x="28" y="70" width="104" height="86" rx="10" stroke-opacity="0.9"/>
+    <circle cx="80" cy="106" r="9"/>
+    <path d="M80 115v18"/>
+  </g>
+
+  <!-- tiny status line -->
+  <text x="1136" y="270" class="mono" font-size="12" fill="#3a4654" text-anchor="end">auth: ok · mfa: enforced · session: secure</text>
+</svg>
