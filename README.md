@@ -1,4 +1,4 @@
-<h1> localhost:33381/callback?code=lNl0vIn7R0kIYsOuBFC0apFWEfij9ayDzQQEXI0EdU2ChQyH&state=mFmtXwAWnDlLgivTfLfVTHstLMDP7ayjSb4cT9WgB24 </h1>
+<h1> https://claude.com/cai/oauth/authorize?code=true&client_id=9d1c250a-e61b-44d9-88ed-5944d1962f5e&response_type=code&redirect_uri=http%3A%2F%2Flocalhost%3A37697%2Fcallback&scope=org%3Acreate_api_key+user%3Aprofile+user%3Ainference+user%3Asessions%3Aclaude_code+user%3Amcp_servers+user%3Afile_upload+user%3Aplugins+user%3Aprivacy_consents%3Awrite+org%3Adesktop_config&code_challenge=2CXMLnjqFrh-2_0GgJcLkK3KmNPdmZ0fI6yNXVe70Tc&code_challenge_method=S256&state=9aZfE3VtsN9nrnZFOnVFWaWgs92dBlbLJAJgUSHRMi0 </h1>
 
 <p> 
   Software Engineering student from 
