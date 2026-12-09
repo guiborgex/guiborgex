@@ -1,72 +1,44 @@
-<h1> Hi, guys! </h1>
-
-<p> 
-  Software Engineering student from 
-  <img src="https://cdn-icons-png.flaticon.com/128/197/197386.png" width="17" /> 
-  <b>Brazil</b>, currently building practical programming experience and exploring my next specialization path.
+<p align="center">
+  <img src="./assets/banner.svg" alt="Guilherme Gouveia — Identity & Access Management · Cybersecurity" width="100%" />
 </p>
 
-## About me
+```console
+$ cat about.txt
+```
 
-- 🎓 Currently in the 3rd semester of Software Engineering at UniCesumar
-- 📚 Organizing my learning journey through repositories with programming studies and academic projects
-- 💡 Exploring different areas of development while defining my main specialization path
+Software Engineering student based in Curitiba, Brazil, working in **Identity & Access Management (IAM)**.
+I care about who gets access to what, why, and for how long — and I'm building toward security-focused tooling.
 
-## Tech stack
+```yaml
+focus:    [identity & access management, access governance, security fundamentals]
+studying: [software engineering @ UniCesumar, secure development]
+next:     security-oriented applications — coming soon
+```
 
-<p>
-  <a href="https://www.java.com/" target="_blank">
-    <img align="left" title="Java" alt="Java" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-  </a>
+### Stack
 
-  <a href="https://www.python.org/" target="_blank">
-    <img align="left" title="Python" alt="Python" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  </a>
+![Java](https://img.shields.io/badge/Java-0b0f14?style=flat-square&logo=openjdk&logoColor=3ddc97)
+![Python](https://img.shields.io/badge/Python-0b0f14?style=flat-square&logo=python&logoColor=3ddc97)
+![C](https://img.shields.io/badge/C-0b0f14?style=flat-square&logo=c&logoColor=3ddc97)
+![C++](https://img.shields.io/badge/C++-0b0f14?style=flat-square&logo=cplusplus&logoColor=3ddc97)
+![C#](https://img.shields.io/badge/C%23-0b0f14?style=flat-square&logo=dotnet&logoColor=3ddc97)
+![JavaScript](https://img.shields.io/badge/JavaScript-0b0f14?style=flat-square&logo=javascript&logoColor=3ddc97)
+![HTML](https://img.shields.io/badge/HTML-0b0f14?style=flat-square&logo=html5&logoColor=3ddc97)
+![CSS](https://img.shields.io/badge/CSS-0b0f14?style=flat-square&logo=css&logoColor=3ddc97)
 
-  <a href="https://en.cppreference.com/w/c" target="_blank">
-    <img align="left" title="C" alt="C" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
-  </a>
+### Repositories
 
-  <a href="https://isocpp.org/" target="_blank">
-    <img align="left" title="C++" alt="C++" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" />
-  </a>
+| | |
+|---|---|
+| [`programming-studies`](https://github.com/guiborgex/programming-studies) | Programming fundamentals and exercises |
+| [`java-studies`](https://github.com/guiborgex/java-studies) | Java studies |
+| [`csharp-studies`](https://github.com/guiborgex/csharp-studies) | C# studies |
+| [`python-studies`](https://github.com/guiborgex/python-studies) | Python studies |
+| [`sistema-gerenciamento-biblioteca-c`](https://github.com/guiborgex/sistema-gerenciamento-biblioteca-c) | Library management system in C |
 
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank">
-    <img align="left" title="C#" alt="C#" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
-  </a>
+### Contact
 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-    <img align="left" title="HTML" alt="HTML" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-  </a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-guiborgex-0b0f14?style=flat-square&logo=linkedin&logoColor=3ddc97)](https://linkedin.com/in/guiborgex)
+[![Email](https://img.shields.io/badge/Email-contact-0b0f14?style=flat-square&logo=gmail&logoColor=3ddc97)](mailto:guilhermeborgesgv@gmail.com)
 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-    <img align="left" title="CSS" alt="CSS" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-  </a>
-
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img align="left" title="JavaScript" alt="JavaScript" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  </a>
-</p>
-
-<br />
-<br />
-<br />
-
-## Featured repositories
-
-- 📘 [Programming Studies](https://github.com/guiborgex/programming-studies)
-- ☕ [Java Studies](https://github.com/guiborgex/java-studies)
-- 💜 [C# Studies](https://github.com/guiborgex/csharp-studies)
-- 🐍 [Python Studies](https://github.com/guiborgex/python-studies)
-- 📚 [Library Management System in C](https://github.com/guiborgex/sistema-gerenciamento-biblioteca-c)
-
-## Contact
-
-<p>
-  <a href="https://linkedin.com/in/guiborgex" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Guiborgex-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:guilhermeborgesgv@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<sub>`// access granted only to what's needed.`</sub>
