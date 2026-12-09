@@ -2,10 +2,6 @@
   <img src="./assets/banner.svg" alt="Guilherme Gouveia — Identity & Access Management · Cybersecurity" width="100%" />
 </p>
 
-```console
-$ cat about.txt
-```
-
 Software Engineering student based in Curitiba, Brazil, working in **Identity & Access Management (IAM)**.
 I care about who gets access to what, why, and for how long — and I'm building toward security-focused tooling.
 
@@ -28,17 +24,15 @@ next:     security-oriented applications — coming soon
 
 ### Repositories
 
-| | |
-|---|---|
-| [`programming-studies`](https://github.com/guiborgex/programming-studies) | Programming fundamentals and exercises |
-| [`java-studies`](https://github.com/guiborgex/java-studies) | Java studies |
-| [`csharp-studies`](https://github.com/guiborgex/csharp-studies) | C# studies |
-| [`python-studies`](https://github.com/guiborgex/python-studies) | Python studies |
-| [`sistema-gerenciamento-biblioteca-c`](https://github.com/guiborgex/sistema-gerenciamento-biblioteca-c) | Library management system in C |
+- [`programming-studies`](https://github.com/guiborgex/programming-studies) — programming fundamentals and exercises
+- [`java-studies`](https://github.com/guiborgex/java-studies) — Java studies
+- [`csharp-studies`](https://github.com/guiborgex/csharp-studies) — C# studies
+- [`python-studies`](https://github.com/guiborgex/python-studies) — Python studies
+- [`sistema-gerenciamento-biblioteca-c`](https://github.com/guiborgex/sistema-gerenciamento-biblioteca-c) — library management system in C
 
 ### Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-guiborgex-0b0f14?style=flat-square&logo=linkedin&logoColor=3ddc97)](https://linkedin.com/in/guiborgex)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-guilhermgouveia-0b0f14?style=flat-square&logo=linkedin&logoColor=3ddc97)](https://www.linkedin.com/in/guilhermgouveia)
 [![Email](https://img.shields.io/badge/Email-contact-0b0f14?style=flat-square&logo=gmail&logoColor=3ddc97)](mailto:guilhermeborgesgv@gmail.com)
 
 <sub>`// access granted only to what's needed.`</sub>
