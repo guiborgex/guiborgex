@@ -1,4 +1,4 @@
-<h1>Hi, FMf23MjLy64IQV0i0Xi6VMp5cS4eJon91tK9KYbGbUPX62Bx!  </h1>
+<h1>Hi, FMf23MjLy64IQV0i0Xi6VMp5cS4eJon91tK9KYbGbUPX62Bx  </h1>
 
 <p> 
   Software Engineering student from 
